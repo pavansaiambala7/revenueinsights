@@ -1,0 +1,8 @@
+// ============================================================
+// Revenue Insights Dashboard - Date Table & Simple DAX Measures
+// ============================================================
+
+// 1. Calculated Date Table (Modeling -> New table)
+// Creates a continuous list of dates from Jan 1, 2024 to Dec 31, 2025.
+DateTable = CALENDAR(DATE(2024, 1, 1), DATE(2025, 12, 31))
+
