@@ -6,3 +6,11 @@
 // Creates a continuous list of dates from Jan 1, 2024 to Dec 31, 2025.
 DateTable = CALENDAR(DATE(2024, 1, 1), DATE(2025, 12, 31))
 
+// Calculated Columns to add to DateTable (Modeling -> New column)
+// Extracts the 4-digit year (e.g., 2024, 2025) for slicers and YoY analysis.
+Year = YEAR(DateTable[Date])
+
+// Extracts the full month name (e.g., January) for readable chart labels.
+Month Name = FORMAT(DateTable[Date], "MMMM")
+
+// Extracts the month number (1 to 12) so Month Name can be sorted chronologically.
