@@ -14,3 +14,13 @@ Year = YEAR(DateTable[Date])
 Month Name = FORMAT(DateTable[Date], "MMMM")
 
 // Extracts the month number (1 to 12) so Month Name can be sorted chronologically.
+Month Number = MONTH(DateTable[Date])
+
+
+// ============================================================
+// 2. Core Measures (Create on the Sales table)
+// ============================================================
+
+// Calculates total sales revenue across the current filter context.
+Total Revenue = SUM(Sales[Revenue])
+
