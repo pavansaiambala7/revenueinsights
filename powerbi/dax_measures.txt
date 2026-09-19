@@ -24,3 +24,8 @@ Month Number = MONTH(DateTable[Date])
 // Calculates total sales revenue across the current filter context.
 Total Revenue = SUM(Sales[Revenue])
 
+// Calculates total quantity of items sold.
+Total Units = SUM(Sales[Units])
+
+// Counts the number of unique customer orders.
+Total Orders = DISTINCTCOUNT(Sales[OrderID])
