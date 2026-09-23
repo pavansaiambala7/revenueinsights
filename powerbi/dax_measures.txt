@@ -29,3 +29,8 @@ Total Units = SUM(Sales[Units])
 
 // Counts the number of unique customer orders.
 Total Orders = DISTINCTCOUNT(Sales[OrderID])
+
+// Calculates average revenue per order safely without divide-by-zero errors.
+Avg Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+// Calculates total revenue for the exact same period in the previous year.
