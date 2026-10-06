@@ -16,3 +16,22 @@ Follow these exact clicks in **Power BI Desktop** to build the **Revenue Insight
 ---
 
 ## Step 2: Create & Connect the Date Table (~3 mins)
+1. Go to **Table view** (the grid icon on the left sidebar).
+2. On the **Home** or **Table tools** ribbon, click **New table**.
+3. Paste the `DateTable` formula from `powerbi/dax_measures.txt` and press **Enter**:
+   ```dax
+   DateTable = CALENDAR(DATE(2024, 1, 1), DATE(2025, 12, 31))
+   ```
+4. With `DateTable` selected, click **New column** three times to add:
+   - `Year = YEAR(DateTable[Date])`
+   - `Month Name = FORMAT(DateTable[Date], "MMMM")`
+   - `Month Number = MONTH(DateTable[Date])`
+5. **Sort Month Name chronologically:**
+   - Click the `Month Name` column header.
+   - On the **Column tools** ribbon, click **Sort by column → Month Number**.
+6. **Mark as Date Table:**
+   - On the **Table tools** ribbon, click **Mark as date table → Mark as date table**.
+   - Select **`Date`** as the date column and click **OK**.
+7. **Create the Relationship:**
+   - Go to **Model view** (the diagram icon on the left sidebar).
+   - Drag **`DateTable[Date]`** and drop it onto **`Sales[OrderDate]`**.
