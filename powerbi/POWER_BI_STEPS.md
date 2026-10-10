@@ -35,3 +35,19 @@ Follow these exact clicks in **Power BI Desktop** to build the **Revenue Insight
 7. **Create the Relationship:**
    - Go to **Model view** (the diagram icon on the left sidebar).
    - Drag **`DateTable[Date]`** and drop it onto **`Sales[OrderDate]`**.
+   - Confirm it creates a **One-to-Many (`1:*`)** relationship.
+
+---
+
+## Step 3: Add the DAX Measures (~3 mins)
+1. Switch to **Report view** (the bar-chart icon on the left sidebar).
+2. In the **Data** pane on the right, right-click **`Sales`** → **New measure**.
+3. Copy and paste each of the 6 measures from `powerbi/dax_measures.txt` one by one:
+   - `Total Revenue` → Format as **Currency ($)**, 0 decimals.
+   - `Total Units` → Format as **Whole number** with comma separator.
+   - `Total Orders` → Format as **Whole number** with comma separator.
+   - `Avg Order Value` → Format as **Currency ($)**, 0 decimals.
+   - `Revenue Last Year` → Format as **Currency ($)**, 0 decimals.
+   - `YoY Growth %` → Format as **Percentage (%)**, 1 decimal.
+
+---
