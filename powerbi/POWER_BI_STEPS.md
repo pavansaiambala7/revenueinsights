@@ -51,3 +51,20 @@ Follow these exact clicks in **Power BI Desktop** to build the **Revenue Insight
    - `YoY Growth %` → Format as **Percentage (%)**, 1 decimal.
 
 ---
+
+## Step 4: Build the One-Page Dashboard (~5 mins)
+Arrange all visuals cleanly on a single page:
+
+### Top Row: 4 KPI Cards
+1. Click an empty spot on the canvas → select **Card** in the **Visualizations** pane.
+2. Drag **`Total Revenue`** into **Fields**.
+3. Repeat to create 3 more cards side by side:
+   - **`Total Orders`**
+   - **`Avg Order Value`**
+   - **`YoY Growth %`**
+
+### Left/Middle: Sales Trend (Line Chart)
+1. Click **Line chart**.
+2. **X-axis:** `DateTable[Year]` and `DateTable[Month Name]` (expand down to Month level using the forked "Expand all down one level" icon in the chart header).
+3. **Y-axis:** `Total Revenue`.
+
