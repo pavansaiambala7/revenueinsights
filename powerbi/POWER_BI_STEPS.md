@@ -68,3 +68,17 @@ Arrange all visuals cleanly on a single page:
 2. **X-axis:** `DateTable[Year]` and `DateTable[Month Name]` (expand down to Month level using the forked "Expand all down one level" icon in the chart header).
 3. **Y-axis:** `Total Revenue`.
 
+### Middle Right: Revenue by Category (Bar Chart)
+1. Click **Stacked bar chart** (or Clustered bar chart).
+2. **Y-axis:** `Sales[Category]`.
+3. **X-axis:** `Total Revenue`.
+
+### Bottom Left: Top 5 Products by Revenue (Bar Chart + Top N Filter)
+1. Click **Clustered bar chart**.
+2. **Y-axis:** `Sales[Product]`.
+3. **X-axis:** `Total Revenue`.
+4. Open the **Filters** pane → expand **`Product`** → set **Filter type** to **Top N** → Show items: **Top `5`** → drag **`Total Revenue`** into **By value** → click **Apply filter**.
+
+### Bottom Right: Revenue by Region (Donut Chart)
+1. Click **Donut chart**.
+2. **Legend:** `Sales[Region]`.
