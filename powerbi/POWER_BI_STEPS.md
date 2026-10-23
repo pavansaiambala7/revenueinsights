@@ -82,3 +82,13 @@ Arrange all visuals cleanly on a single page:
 ### Bottom Right: Revenue by Region (Donut Chart)
 1. Click **Donut chart**.
 2. **Legend:** `Sales[Region]`.
+3. **Values:** `Total Revenue`.
+
+### Top or Left Panel: 3 Interactive Slicers
+1. Add a **Slicer** visual for **`DateTable[Year]`** (set Slicer settings → Style: **Tile** or **Dropdown**).
+2. Add a **Slicer** visual for **`Sales[Region]`**.
+3. Add a **Slicer** visual for **`Sales[Category]`**.
+
+---
+
+## Step 5: Simple Formatting Tips (~2 mins)
