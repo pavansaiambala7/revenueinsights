@@ -92,3 +92,12 @@ Arrange all visuals cleanly on a single page:
 ---
 
 ## Step 5: Simple Formatting Tips (~2 mins)
+1. **Add a Title:** Insert → **Text box** at the top: **`Revenue Insights Dashboard (2024–2025)`** (Bold, 20pt, dark navy).
+2. **Pick One Colour Theme:** Go to **View** ribbon → **Themes** → choose a clean built-in theme (e.g., **Executive** or **Tidal**).
+3. **Clean Look:** Turn off unnecessary backgrounds or add a subtle border/shadow (**Format visual → General → Effects → Visual border / Shadow**) so each card and chart looks neat.
+
+---
+
+## Step 6: Save & Export for GitHub
+1. Press **Ctrl + S** and save the file as `powerbi/Revenue_Insights_Dashboard.pbix`.
+2. Take a full-screen screenshot of the finished dashboard (e.g., `Windows + Shift + S`) and save it as `dashboard_screenshot.png` in the project root so you can display it in `README.md`.
