@@ -38,3 +38,4 @@ Revenue Last Year = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DateTable[Date
 
 // Calculates the year-over-year percentage change in revenue.
 YoY Growth % = DIVIDE([Total Revenue] - [Revenue Last Year], [Revenue Last Year])
+
